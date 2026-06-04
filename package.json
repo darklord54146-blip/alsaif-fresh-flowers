@@ -1,0 +1,19 @@
+{
+  "name": "alsaif-fresh-flowers",
+  "version": "1.0.0",
+  "description": "Alsaif Fresh Flowers & Wedding Planner — landing page with API backend",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.7",
+    "express": "^4.21.2",
+    "express-rate-limit": "^7.5.0"
+  }
+}
